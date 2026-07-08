@@ -16,3 +16,8 @@ img {
 h1 {
   text-align: center;
 }
+
+a {
+  display: flex;
+  align-items: center;
+}
